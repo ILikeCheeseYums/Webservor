@@ -26,13 +26,15 @@ h3{
 .unreal-button{
   background-color: white;
   color: lightskyblue;
-  width: 100%;
-  margin-top: 1rem;
-  border: none;
+  margin-top:1rem ;
+  border-color: white;
 }
-
 .unreal-button a{
+  text-align: center;
+  display: inline-block;
   color: inherit;
+  height: 100%;
+  padding: 0.5rem;
   text-decoration: none;
   font-size: 1.5rem;
 }

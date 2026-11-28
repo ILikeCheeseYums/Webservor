@@ -27,6 +27,11 @@ article h3{
 }
 article ul{
   padding: 2rem;
+  text-decoration: underline;
+  list-style: circle;
+}
+li:not(:last-child) {
+  margin-bottom: 12px;
 }
 video{
   padding: 2rem;
@@ -36,11 +41,14 @@ video{
 .unreal-button{
   background-color: white;
   color: lightskyblue;
-  padding: 2rem;
+
   border-color: white;
 }
 .unreal-button a{
+  display: inline-block;
   color: inherit;
+  height: 100%;
+  padding: 2rem;
   text-decoration: none;
   font-size: 1.5rem;
 }
