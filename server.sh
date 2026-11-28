@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+# for future implementation of my own ncat
+# clang++ my_ncat/my_ncat.cpp -o my_ncat/my_ncat
+
 INDEX_PAGE='src/index.html'
 NOT_FOUND_PAGE='src/404.html'
 
@@ -27,3 +30,5 @@ export -f handel_request
 while true; do
   ncat -l 8080 -c'handel_request'
 done
+
+# ./my_ncat/my_ncat

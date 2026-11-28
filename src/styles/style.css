@@ -7,13 +7,40 @@
 body{
   background-color: lightskyblue;
   color: white;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  align-items: start;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+h3{
+  background-color: white;
+  color: lightskyblue;
+}
+article{
+  border: 3px solid white;
   height: 100vh;
-  display: flex;
-  flex-direction: column;
-  max-width: 100vw;
-  align-items: center;
+}
+article h3{
+  padding: 2rem;
+}
+article ul{
+  padding: 2rem;
 }
 video{
-  height: 1900px;
-  width: 1200px;
+  padding: 2rem;
+  height: 600px;
+  width: 100%;
+}
+.unreal-button{
+  background-color: white;
+  color: lightskyblue;
+  padding: 2rem;
+  border-color: white;
+}
+.unreal-button a{
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.5rem;
 }
