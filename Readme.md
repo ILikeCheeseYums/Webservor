@@ -39,7 +39,7 @@ if not show the 404 page
 - clone the repo with git clone
 - install ncat on ya system
 - run the server.sh file with sh server.sh or ./server.sh
-- remember if video doesnt load or there are not found errors then just restart the server again twice idk why it hapens but it is a bug im tryin to fix maybe i could better fix it when i write my own ncat finally when i get how to do that 
+- remember if video doesnt load or there are not found errors then just restart the server again twice and reload from the network tab in dev tools idk why it hapens but it is a bug im tryin to fix maybe i could better fix it when i write my own ncat finally when i get how to do that 
 
 
 
