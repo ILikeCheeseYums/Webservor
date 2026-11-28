@@ -1,5 +1,29 @@
-#!/bin/bash
+#!/usr/bin/env bash
+
 INDEX_PAGE='src/index.html'
+NOT_FOUND_PAGE='src/404.html'
+
+handel_request(){
+  read -r method path protocol
+
+  if [ "$path" = "/" ]; then
+    file="$INDEX_PAGE"
+  else
+    file="src/${path}"
+  fi
+
+if ls "$file" >/dev/null 2>&1; then
+    printf "HTTP/1.1 200 OK\n\n"
+    cat "$file"
+  else
+    printf "HTTP/1.1 200 OK\n\n"
+    cat "$NOT_FOUND_PAGE"
+  fi
+}
+
+export INDEX_PAGE NOT_FOUND_PAGE
+export -f handel_request
+
 while true; do
-(echo -e "HTTP/1.1 200 OK\\n";cat $INDEX_PAGE)|nc -l 8080
+  ncat -l 8080 -c'handel_request'
 done
