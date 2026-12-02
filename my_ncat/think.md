@@ -1,3 +1,0 @@
-- so what is ncat exactly how exactly is diff from nc??
-- what stuff and tech do i need to learn to replicate it ??
-- must learn to implement tcp shinanigens soon!

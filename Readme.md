@@ -9,7 +9,7 @@
 #### Devlog-01
 Saw some videos from  
 - Firship: [Bash in 100 Seconds](https://youtu.be/I4EWvMFj37g)
-- Bread on Peguin: [Writing your first shell script ](https://youtu.be/EUXD6xeEqRg)
+- Bread on Peguin(The Goat btw :3): [Writing your first shell script ](https://youtu.be/EUXD6xeEqRg)
 
 - For the first version i simply piped a echo command which echoed the header text  and then i piped a cat command which shows the contents of the index.html file into the netcat command file which litens at the port 8080
 ```bash
@@ -34,6 +34,13 @@ if not show the 404 page
 - wrote a basic cpp single file program and failed miserably so deleted everything out frustration!!!ughhhhhhh whyyyy!!!! is this sooo bonkers
 - i achieved nearly nothing in this devlog :< just learned alot about sockets and stuff along with cpp libs though 
 - wait ik i could decorate my home page and stuff maybe even more cuz it kinda sucks rn
+
+#### Devlog-04
+- today i truly complete this project!
+- wrote a simple cpp program for the ncat replacement it WORKS!!!
+- but it has lot of bugs and its a absolute nightmare when portforwarded
+- whats seems to be the issue here??
+- added more vairety for headers and stuff!! it works !! no errors! this is tooo good to be true!!! it works even when portforwarded!!! lessss gooooooo
 
 # How run on your side
 - clone the repo with git clone
